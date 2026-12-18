@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaurab Bhattarai</title>
+    <meta name="description" content="Gaurab Bhattarai is an aspiring IT student and fresher from Kathmandu building hands-on skills in networking, IT support and web fundamentals. Open to internships." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050a1c'/%3E%3Cpath d='M32 14 18 27v23h10V38h8v12h10V27L32 14Z' fill='none' stroke='%23f59e0b' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body class="bg-[#050a1c] text-slate-200 antialiased overflow-x-hidden selection:bg-orange-400/30">
+
+    <div class="fixed inset-0 pointer-events-none z-0">
+      <div id="bg-layer-1" class="absolute -inset-40 opacity-60">
+        <div class="absolute top-[5%] left-[10%] w-[40rem] h-[40rem] rounded-full bg-blue-700/20 blur-[120px]"></div>
+        <div class="absolute top-[40%] right-[5%] w-[30rem] h-[30rem] rounded-full bg-indigo-600/15 blur-[100px]"></div>
+        <div class="absolute bottom-[10%] left-[20%] w-[35rem] h-[35rem] rounded-full bg-cyan-600/10 blur-[120px]"></div>
+      </div>
+      <div id="bg-layer-2" class="absolute -inset-20">
+        <div class="absolute top-[20%] right-[25%] w-1 h-1 rounded-full bg-white/60"></div>
+        <div class="absolute top-[35%] left-[15%] w-1 h-1 rounded-full bg-white/40"></div>
+        <div class="absolute top-[60%] right-[10%] w-1.5 h-1.5 rounded-full bg-orange-300/50"></div>
+        <div class="absolute top-[75%] left-[30%] w-1 h-1 rounded-full bg-white/50"></div>
+        <div class="absolute top-[15%] left-[45%] w-1 h-1 rounded-full bg-cyan-300/50"></div>
+        <div class="absolute top-[85%] right-[40%] w-1 h-1 rounded-full bg-white/40"></div>
+        <div class="absolute top-[50%] left-[60%] w-1 h-1 rounded-full bg-white/30"></div>
+        <div class="absolute top-[92%] left-[80%] w-1.5 h-1.5 rounded-full bg-orange-300/40"></div>
+      </div>
+      <div id="bg-layer-3" class="absolute inset-0 opacity-[0.04]" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 48px 48px;"></div>
+    </div>
+
+    <header id="nav" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#050a1c]/40 border-b border-white/5">
+      <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+        <div class="hidden xl:flex items-center gap-6 text-[10px] tracking-[0.15em] font-medium text-slate-400">
+          <a href="index.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 text-white "><i data-lucide="home" class="w-3.5 h-3.5"></i>HOME</a>
+          <a href="about.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="user" class="w-3.5 h-3.5"></i>ABOUT</a>
+          <a href="experience.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="briefcase" class="w-3.5 h-3.5"></i>EXPERIENCE</a>
+          <a href="skills.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>SKILLS</a>
+        </div>
+        <a href="index.html" data-page-link class="group flex items-center justify-center w-10 h-10 rounded-full border border-white/10 hover:border-orange-400/60 transition-all duration-500 hover:rotate-[360deg] shrink-0">
+          <span class="serif text-lg font-semibold text-white">G</span>
+        </a>
+        <div class="hidden xl:flex items-center gap-6 text-[10px] tracking-[0.15em] font-medium text-slate-400">
+          <a href="certifications.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="award" class="w-3.5 h-3.5"></i>CERTIFICATIONS</a>
+          <a href="education.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>EDUCATION</a>
+          <a href="snapshots.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="camera" class="w-3.5 h-3.5"></i>SNAPSHOTS</a>
+          <a href="contact.html" data-page-link class="nav-link relative flex items-center gap-1.5 transition-colors duration-300 hover:text-white "><i data-lucide="mail" class="w-3.5 h-3.5"></i>CONTACT</a>
+        </div>
+        <button id="menu-btn" class="xl:hidden text-slate-300"><i data-lucide="menu" class="w-5 h-5"></i></button>
+      </nav>
+      <div id="mobile-menu" class="xl:hidden">
+        <a href="index.html" data-page-link><i data-lucide="home" class="w-4 h-4"></i>HOME</a>
+        <a href="about.html" data-page-link><i data-lucide="user" class="w-4 h-4"></i>ABOUT</a>
+        <a href="experience.html" data-page-link><i data-lucide="briefcase" class="w-4 h-4"></i>EXPERIENCE</a>
+        <a href="skills.html" data-page-link><i data-lucide="layout-grid" class="w-4 h-4"></i>SKILLS</a>
+        <a href="certifications.html" data-page-link><i data-lucide="award" class="w-4 h-4"></i>CERTIFICATIONS</a>
+        <a href="education.html" data-page-link><i data-lucide="graduation-cap" class="w-4 h-4"></i>EDUCATION</a>
+        <a href="snapshots.html" data-page-link><i data-lucide="camera" class="w-4 h-4"></i>SNAPSHOTS</a>
+        <a href="contact.html" data-page-link><i data-lucide="mail" class="w-4 h-4"></i>CONTACT</a>
+      </div>
+    </header>
+
+    <main class="relative z-10">
+      <section id="hero" class="relative min-h-screen flex flex-col items-center justify-center pt-20 pb-16 overflow-hidden">
+        <canvas id="hero-gl" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+        <div id="hero-laser" class="absolute inset-y-0 left-1/2 pointer-events-none" aria-hidden="true">
+          <div class="relative w-px h-full -translate-x-1/2">
+            <div class="laser-pulse absolute inset-y-0 -left-8 w-16 bg-cyan-500/10 blur-2xl"></div>
+            <div class="laser-pulse absolute inset-y-0 -left-1.5 w-3 bg-blue-400/30 blur-md"></div>
+            <div class="laser-pulse absolute inset-y-0 -left-px w-0.5 bg-gradient-to-b from-transparent via-cyan-300 to-transparent"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-cyan-200 blur-[2px] laser-pulse"></div>
+          </div>
+          <style>@keyframes laserPulse{0%,100%{opacity:.5}50%{opacity:1}}.laser-pulse{animation:laserPulse 3s ease-in-out infinite}</style>
+        </div>
+        <div class="absolute top-1/3 left-6 md:left-12 hero-el flex items-center gap-3 text-xs tracking-[0.3em] text-slate-500">
+          <span>01</span><span class="w-8 h-px bg-slate-600"></span>
+        </div>
+        <div class="absolute top-1/3 right-6 md:right-12 hero-el flex items-center gap-3 text-xs tracking-[0.3em] text-slate-500">
+          <span class="w-8 h-px bg-slate-600"></span><i data-lucide="sparkles" class="w-4 h-4 text-orange-300/70"></i>
+        </div>
+
+        <div id="torus" class="relative w-64 h-64 md:w-80 md:h-80 mb-10 hero-el rounded-full">
+          <img src="img/home-hero.jpg" alt="Gaurab Bhattarai" class="absolute inset-0 w-full h-full object-cover rounded-full shadow-2xl shadow-blue-950/60" />
+          <div class="absolute -inset-6 rounded-full border border-white/5 animate-[spin_30s_linear_infinite]"></div>
+        </div>
+
+        <p class="hero-el text-xs tracking-[0.55em] text-orange-300/80 font-medium mb-4">KATHMANDU · NEPAL</p>
+        <h1 class="hero-el serif text-4xl sm:text-6xl md:text-7xl font-medium tracking-tight text-white text-center px-4">GAURAB BHATTARAI</h1>
+        <p class="hero-el mt-5 text-xs tracking-[0.4em] text-slate-300 text-center"><span id="hero-role">ASPIRING IT STUDENT</span></p>
+        <div class="hero-el fx-available mt-6 inline-flex items-center gap-2.5 rounded-full border border-emerald-400/20 bg-emerald-400/[0.04] px-4 py-2 text-[10px] tracking-[0.25em] text-emerald-200/80">
+          <span class="relative flex h-2 w-2">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+          </span>
+          OPEN TO INTERNSHIPS
+        </div>
+
+        <button id="scroll-indicator" data-target="cards" class="hero-el absolute bottom-10 flex flex-col items-center gap-2 text-slate-500 bg-transparent border-0 hover:text-orange-300 transition-colors duration-300">
+          <span class="text-xs tracking-[0.3em]">SCROLL</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
+        </button>
+      </section>
+
+      <section id="snapshot" class="relative px-6 pt-6 pb-2">
+        <div class="max-w-6xl mx-auto">
+          <div class="fx-marquee mb-14">
+            <div class="fx-marquee-track">
+              <span>NETWORKING <b>✦</b> IT SUPPORT <b>✦</b> DOCUMENTATION <b>✦</b> WEB FUNDAMENTALS <b>✦</b> PROBLEM SOLVING <b>✦</b> CONTENT CREATION <b>✦</b> TEAMWORK <b>✦</b></span>
+              <span aria-hidden="true">NETWORKING <b>✦</b> IT SUPPORT <b>✦</b> DOCUMENTATION <b>✦</b> WEB FUNDAMENTALS <b>✦</b> PROBLEM SOLVING <b>✦</b> CONTENT CREATION <b>✦</b> TEAMWORK <b>✦</b></span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div data-fx-tilt class="fx-stat rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="animation-delay:.05s">
+              <p class="serif text-3xl text-white"><span data-count="2">0</span><span class="text-orange-300">+</span></p>
+              <p class="mt-2 text-[10px] tracking-[0.28em] text-slate-500">YEARS STUDYING IT</p>
+            </div>
+            <div data-fx-tilt class="fx-stat rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="animation-delay:.14s">
+              <p class="serif text-3xl text-white"><span data-count="90">0</span><span class="text-orange-300">+</span></p>
+              <p class="mt-2 text-[10px] tracking-[0.28em] text-slate-500">NOBEL PROGRAM HOURS</p>
+            </div>
+            <div data-fx-tilt class="fx-stat rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="animation-delay:.23s">
+              <p class="serif text-3xl text-white"><span data-count="6" data-suffix=".0">0</span></p>
+              <p class="mt-2 text-[10px] tracking-[0.28em] text-slate-500">IELTS BAND</p>
+            </div>
+            <div data-fx-tilt class="fx-stat rounded-2xl border border-white/10 bg-white/[0.025] p-6" style="animation-delay:.32s">
+              <p class="serif text-3xl text-white"><span data-count="1">0</span></p>
+              <p class="mt-2 text-[10px] tracking-[0.28em] text-slate-500">INTERNSHIP COMPLETED</p>
+            </div>
+          </div>
+          <p class="mt-6 text-center text-xs leading-relaxed text-slate-500">An aspiring IT student, early in the journey and deliberate about every step.</p>
+        </div>
+      </section>
+
+      <section id="cards" class="relative py-24 px-6">
+        <div class="max-w-6xl mx-auto mb-10 flex items-center gap-3 text-xs tracking-[0.4em] text-slate-400">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-orange-300"></i> WHAT I DO
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-5">
+          <a href="skills.html" data-page-link class="studio-card shell-card group relative p-[1px] rounded-3xl bg-gradient-to-b from-neutral-800 to-transparent hover:-translate-y-2 transition-all duration-500">
+            <div class="absolute inset-0 rounded-[inherit] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.9), transparent 50deg, transparent 310deg, rgba(253,186,116,.9)); opacity: var(--glow-opacity, 0);"></div>
+            <div class="absolute inset-[-12px] rounded-[inherit] blur-[12px] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.55), transparent 50deg, transparent 310deg, rgba(253,186,116,.55)); opacity: calc(var(--glow-opacity, 0) * .6);"></div>
+            <div class="relative z-10 h-full bg-[#0a1128] rounded-[inherit] p-8 flex flex-col items-center gap-6 overflow-hidden">
+              <i data-lucide="layers" class="w-4 h-4 text-slate-500 self-start group-hover:text-orange-300 transition-colors duration-300"></i>
+              <i data-lucide="network" class="w-12 h-12 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+              <div class="text-center"><p class="text-xs tracking-[0.3em] text-slate-300 font-medium">NETWORKING</p><p class="text-xs tracking-[0.3em] text-orange-300/70 mt-2">01</p><p class="mt-3 text-[10px] leading-relaxed text-slate-500 tracking-normal">Labs, topologies and TCP/IP fundamentals</p></div>
+            </div>
+          </a>
+          <a href="skills.html" data-page-link class="studio-card shell-card group relative p-[1px] rounded-3xl bg-gradient-to-b from-neutral-800 to-transparent hover:-translate-y-2 transition-all duration-500">
+            <div class="absolute inset-0 rounded-[inherit] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.9), transparent 50deg, transparent 310deg, rgba(253,186,116,.9)); opacity: var(--glow-opacity, 0);"></div>
+            <div class="absolute inset-[-12px] rounded-[inherit] blur-[12px] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.55), transparent 50deg, transparent 310deg, rgba(253,186,116,.55)); opacity: calc(var(--glow-opacity, 0) * .6);"></div>
+            <div class="relative z-10 h-full bg-[#0a1128] rounded-[inherit] p-8 flex flex-col items-center gap-6 overflow-hidden">
+              <i data-lucide="layers" class="w-4 h-4 text-slate-500 self-start group-hover:text-orange-300 transition-colors duration-300"></i>
+              <i data-lucide="server" class="w-12 h-12 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+              <div class="text-center"><p class="text-xs tracking-[0.3em] text-slate-300 font-medium">IT SUPPORT</p><p class="text-xs tracking-[0.3em] text-orange-300/70 mt-2">02</p><p class="mt-3 text-[10px] leading-relaxed text-slate-500 tracking-normal">Systems, printers and day-to-day fixes</p></div>
+            </div>
+          </a>
+          <a href="skills.html" data-page-link class="studio-card shell-card group relative p-[1px] rounded-3xl bg-gradient-to-b from-neutral-800 to-transparent hover:-translate-y-2 transition-all duration-500">
+            <div class="absolute inset-0 rounded-[inherit] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.9), transparent 50deg, transparent 310deg, rgba(253,186,116,.9)); opacity: var(--glow-opacity, 0);"></div>
+            <div class="absolute inset-[-12px] rounded-[inherit] blur-[12px] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.55), transparent 50deg, transparent 310deg, rgba(253,186,116,.55)); opacity: calc(var(--glow-opacity, 0) * .6);"></div>
+            <div class="relative z-10 h-full bg-[#0a1128] rounded-[inherit] p-8 flex flex-col items-center gap-6 overflow-hidden">
+              <i data-lucide="layers" class="w-4 h-4 text-slate-500 self-start group-hover:text-orange-300 transition-colors duration-300"></i>
+              <i data-lucide="pen-tool" class="w-12 h-12 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+              <div class="text-center"><p class="text-xs tracking-[0.3em] text-slate-300 font-medium">CONTENT CREATION</p><p class="text-xs tracking-[0.3em] text-orange-300/70 mt-2">03</p><p class="mt-3 text-[10px] leading-relaxed text-slate-500 tracking-normal">Video edits and visual storytelling</p></div>
+            </div>
+          </a>
+          <a href="skills.html" data-page-link class="studio-card shell-card group relative p-[1px] rounded-3xl bg-gradient-to-b from-neutral-800 to-transparent hover:-translate-y-2 transition-all duration-500">
+            <div class="absolute inset-0 rounded-[inherit] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.9), transparent 50deg, transparent 310deg, rgba(253,186,116,.9)); opacity: var(--glow-opacity, 0);"></div>
+            <div class="absolute inset-[-12px] rounded-[inherit] blur-[12px] pointer-events-none transition-opacity duration-300" style="background: conic-gradient(from var(--cursor-angle, 0deg), rgba(253,186,116,.55), transparent 50deg, transparent 310deg, rgba(253,186,116,.55)); opacity: calc(var(--glow-opacity, 0) * .6);"></div>
+            <div class="relative z-10 h-full bg-[#0a1128] rounded-[inherit] p-8 flex flex-col items-center gap-6 overflow-hidden">
+              <i data-lucide="layers" class="w-4 h-4 text-slate-500 self-start group-hover:text-orange-300 transition-colors duration-300"></i>
+              <i data-lucide="lightbulb" class="w-12 h-12 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all duration-500"></i>
+              <div class="text-center"><p class="text-xs tracking-[0.3em] text-slate-300 font-medium">PROBLEM SOLVING</p><p class="text-xs tracking-[0.3em] text-orange-300/70 mt-2">04</p><p class="mt-3 text-[10px] leading-relaxed text-slate-500 tracking-normal">Document, test and improve</p></div>
+            </div>
+          </a>
+        </div>
+        <div class="max-w-6xl mx-auto mt-14 flex flex-wrap justify-center gap-5">
+          <a href="about.html" data-page-link class="group fx-magnetic inline-flex items-center gap-3 px-7 py-3 rounded-md border border-white/15 text-xs tracking-[0.3em] text-slate-200 font-medium hover:border-orange-300/60 hover:text-orange-200 transition-all duration-300">
+            ABOUT ME <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300"></i>
+          </a>
+          <a href="experience.html" data-page-link class="group fx-magnetic inline-flex items-center gap-3 px-7 py-3 rounded-md border border-orange-300/40 text-xs tracking-[0.3em] text-orange-200 font-medium hover:bg-orange-300/10 hover:border-orange-300 transition-all duration-300">
+            FULL EXPERIENCE <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300"></i>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacts" class="relative border-t border-white/5 py-16 px-6 mt-12">
+      <div class="max-w-6xl mx-auto flex flex-col gap-10">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-10">
+          <div class="footer-el flex items-center gap-4">
+            <a href="https://www.linkedin.com/in/gaurab-bhattarai-np" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-orange-300/50 hover:-translate-y-1 transition-all duration-300"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M4.98 3.5C4.98 4.881 3.87 6 2.5 6S0 4.881 0 3.5 1.12 1 2.5 1s2.48 1.119 2.48 2.5zM.22 8.5h4.56V24H.22V8.5zM8.5 8.5h4.37v2.06h.06c.61-1.15 2.1-2.36 4.32-2.36 4.62 0 5.47 3.04 5.47 6.99V24h-4.56v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.17V24H8.5V8.5z"/></svg></a>
+            <a href="https://github.com/techwithgaurab" target="_blank" rel="noopener" aria-label="GitHub" class="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-orange-300/50 hover:-translate-y-1 transition-all duration-300"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.334-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.5 11.5 0 013.003-.404c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.652.241 2.873.118 3.176.77.84 1.232 1.91 1.232 3.22 0 4.61-2.807 5.624-5.48 5.921.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+            <a href="mailto:bhattaraigaurab1234@gmail.com" aria-label="Email" class="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:border-orange-300/50 hover:-translate-y-1 transition-all duration-300"><i data-lucide="mail" class="w-4 h-4"></i></a>
+          </div>
+          <div class="footer-el serif text-4xl font-semibold text-white tracking-tight">G<span class="text-orange-300">.</span></div>
+          <p class="footer-el text-xs tracking-[0.2em] text-slate-500">© 2026 &nbsp;·&nbsp; GAURAB BHATTARAI &nbsp;·&nbsp; ALL RIGHTS RESERVED</p>
+        </div>
+        <nav class="footer-el flex flex-wrap justify-center gap-x-8 gap-y-3 text-xs tracking-[0.15em] text-slate-400 pt-8 border-t border-white/5">
+          <a href="index.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="home" class="w-3.5 h-3.5"></i>HOME</a>
+            <a href="about.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="user" class="w-3.5 h-3.5"></i>ABOUT</a>
+            <a href="experience.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i>EXPERIENCE</a>
+            <a href="skills.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="layout-grid" class="w-3.5 h-3.5"></i>SKILLS</a>
+            <a href="certifications.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="award" class="w-3.5 h-3.5"></i>CERTIFICATIONS</a>
+            <a href="education.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>EDUCATION</a>
+            <a href="snapshots.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="camera" class="w-3.5 h-3.5"></i>SNAPSHOTS</a>
+            <a href="contact.html" data-page-link class="hover:text-orange-300 transition-colors duration-300 flex items-center gap-1.5"><i data-lucide="mail" class="w-3.5 h-3.5"></i>CONTACT</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script>
+      lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.to("#bg-layer-1", { yPercent: -18, ease: "none", scrollTrigger: { trigger: document.body, start: "top top", end: "bottom bottom", scrub: 1.2 } });
+      gsap.to("#bg-layer-2", { yPercent: -35, ease: "none", scrollTrigger: { trigger: document.body, start: "top top", end: "bottom bottom", scrub: 0.8 } });
+
+      gsap.fromTo("#nav", { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: "power3.out" });
+      gsap.fromTo(".footer-el", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.1, ease: "power2.out", scrollTrigger: { trigger: "#contacts", start: "top 90%" } });
+      
+    </script>
+    
+    <script>
+      gsap.fromTo(".hero-el", { opacity: 0, y: 40, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.2, stagger: 0.14, ease: "power3.out", delay: 0.25 });
+      gsap.to("#torus", { yPercent: 30, rotate: 25, scale: 0.85, ease: "none", scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: 1 } });
+      gsap.to("#hero", { opacity: 0.15, ease: "none", scrollTrigger: { trigger: "#hero", start: "40% top", end: "bottom top", scrub: true } });
+      gsap.to("#torus", { y: "-=14", duration: 3.2, yoyo: true, repeat: -1, ease: "sine.inOut" });
+      gsap.fromTo(".studio-card", { opacity: 0, y: 70, filter: "blur(10px)", scale: 0.94 }, { opacity: 1, y: 0, filter: "blur(0px)", scale: 1, duration: 1, stagger: 0.12, ease: "power3.out", scrollTrigger: { trigger: "#cards", start: "top 78%" } });
+      window.addEventListener("mousemove", e => {
+        const px = (e.clientX / window.innerWidth - 0.5), py = (e.clientY / window.innerHeight - 0.5);
+        gsap.to("#torus", { rotationY: px * 10, rotationX: -py * 10, x: px * 20, duration: 1, ease: "power2.out", overwrite: "auto" });
+      });
+    </script>
+    <script>
+      (function(){
+        var canvas=document.getElementById('hero-gl');
+        if(!canvas)return;
+        var gl=canvas.getContext('webgl',{alpha:true,premultipliedAlpha:false});
+        if(!gl)return;
+        function resize(){var d=Math.min(window.devicePixelRatio||1,2);canvas.width=canvas.clientWidth*d;canvas.height=canvas.clientHeight*d;gl.viewport(0,0,canvas.width,canvas.height);}
+        window.addEventListener('resize',resize);resize();
+        function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o;}
+        function prog(v,f){var p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,v));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,f));gl.linkProgram(p);return p;}
+        var gp=prog('attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}',
+          'precision mediump float;uniform vec2 r;uniform float t;'+
+          'void main(){vec2 uv=gl_FragCoord.xy/r;'+
+          'vec2 c1=vec2(.28+.14*sin(t*.31),.62+.12*cos(t*.42));'+
+          'vec2 c2=vec2(.74+.12*cos(t*.24),.34+.14*sin(t*.37));'+
+          'vec2 c3=vec2(.5+.2*sin(t*.19+2.),.5+.18*sin(t*.28+1.));'+
+          'float d1=exp(-3.2*length(uv-c1));float d2=exp(-3.2*length(uv-c2));float d3=exp(-3.8*length(uv-c3));'+
+          'vec3 col=vec3(.13,.25,.78)*d1+vec3(.04,.5,.6)*d2+vec3(.98,.55,.25)*d3*.5;'+
+          'float a=clamp((d1+d2+d3)*.5,0.,.75);gl_FragColor=vec4(col,a);}');
+        var pp=prog('attribute vec2 a;attribute float s;varying float vs;void main(){vs=s;gl_Position=vec4(a,0.,1.);gl_PointSize=s;}',
+          'precision mediump float;varying float vs;'+
+          'void main(){vec2 d=gl_PointCoord-vec2(.5);float m=smoothstep(.5,.08,length(d));'+
+          'vec3 c=mix(vec3(.55,.7,1.),vec3(1.,.78,.45),step(3.2,vs));'+
+          'gl_FragColor=vec4(c*m,m*.9);}');
+        var qb=gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER,qb);
+        gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+        var mx=0,my=0;
+        window.addEventListener('mousemove',function(e){
+          var b=canvas.getBoundingClientRect();
+          mx=((e.clientX-b.left)/b.width)*2-1;
+          my=-(((e.clientY-b.top)/b.height)*2-1);
+        });
+        var N=1400,pos=new Float32Array(N*2),vel=new Float32Array(N*2),siz=new Float32Array(N);
+        function spawn(i){pos[2*i]=Math.random()*2-1;pos[2*i+1]=Math.random()*2-1;vel[2*i]=0;vel[2*i+1]=0;siz[i]=1.5+Math.random()*3.5;}
+        for(var i=0;i<N;i++){spawn(i);}
+        var pb=gl.createBuffer(),sb=gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER,sb);gl.bufferData(gl.ARRAY_BUFFER,siz,gl.STATIC_DRAW);
+        var t0=performance.now();
+        function frame(now){
+          var t=(now-t0)/1000,dt=.016;
+          gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+          gl.enable(gl.BLEND);
+          gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+          gl.useProgram(gp);
+          gl.bindBuffer(gl.ARRAY_BUFFER,qb);
+          var lp=gl.getAttribLocation(gp,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+          gl.uniform2f(gl.getUniformLocation(gp,'r'),canvas.width,canvas.height);
+          gl.uniform1f(gl.getUniformLocation(gp,'t'),t);
+          gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+          for(var i=0;i<N;i++){
+            var dx=mx-pos[2*i],dy=my-pos[2*i+1],d=Math.sqrt(dx*dx+dy*dy)+1e-4;
+            var f=.6/(d+.08);
+            vel[2*i]+=(dx/d*f-dy/d*f*.35)*dt;
+            vel[2*i+1]+=(dy/d*f+dx/d*f*.35)*dt;
+            vel[2*i]*=.99;vel[2*i+1]*=.99;
+            pos[2*i]+=vel[2*i]*dt;pos[2*i+1]+=vel[2*i+1]*dt;
+            if(d<.06)spawn(i);
+          }
+          gl.blendFunc(gl.SRC_ALPHA,gl.ONE);
+          gl.useProgram(pp);
+          gl.bindBuffer(gl.ARRAY_BUFFER,pb);gl.bufferData(gl.ARRAY_BUFFER,pos,gl.DYNAMIC_DRAW);
+          var la=gl.getAttribLocation(pp,'a');gl.enableVertexAttribArray(la);gl.vertexAttribPointer(la,2,gl.FLOAT,false,0,0);
+          gl.bindBuffer(gl.ARRAY_BUFFER,sb);
+          var ls=gl.getAttribLocation(pp,'s');gl.enableVertexAttribArray(ls);gl.vertexAttribPointer(ls,1,gl.FLOAT,false,0,0);
+          gl.drawArrays(gl.POINTS,0,N);
+          requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      })();
+    </script>
+    <script>
+      (function(){
+        var cards = document.querySelectorAll('.studio-card, #torus');
+        cards.forEach(function(card){ card.classList.add('flash-card'); });
+        window.addEventListener('pointermove', function(e){
+          cards.forEach(function(card){
+            var r = card.getBoundingClientRect();
+            var dx = e.clientX - (r.left + r.width / 2);
+            var dy = e.clientY - (r.top + r.height / 2);
+            var angle = Math.atan2(dy, dx) * 180 / Math.PI + 90;
+            var dist = Math.hypot(dx, dy);
+            var edge = Math.hypot(r.width / 2, r.height / 2);
+            var proximity = Math.max(0, 1 - Math.abs(dist - edge) / 220);
+            card.style.setProperty('--cursor-angle', angle + 'deg');
+            card.style.setProperty('--proximity', proximity.toFixed(3));
+          });
+        });
+        window.addEventListener('mousemove', function(e){
+          var px = e.clientX / window.innerWidth - 0.5;
+          var py = e.clientY / window.innerHeight - 0.5;
+          var dist = Math.hypot(px, py);
+          if (dist < 0.33) {
+            gsap.to('#torus', { rotationY: px * 16, rotationX: -py * 16, x: px * 280, y: py * 200, duration: 0.8, ease: 'power3.out', overwrite: 'auto' });
+          } else {
+            gsap.to('#torus', { rotationY: px * 8, rotationX: -py * 8, x: 0, y: 0, duration: 1.4, ease: 'elastic.out(1, 0.35)', overwrite: 'auto' });
+          }
+        });
+      })();
+    </script>
+    <script>
+      (function(){
+        var shells = document.querySelectorAll('.shell-card');
+        window.addEventListener('pointermove', function(e){
+          shells.forEach(function(card){
+            var r = card.getBoundingClientRect();
+            var dx = e.clientX - (r.left + r.width / 2);
+            var dy = e.clientY - (r.top + r.height / 2);
+            var angle = Math.atan2(dy, dx) * 180 / Math.PI + 90;
+            var dist = Math.hypot(dx, dy);
+            var edge = Math.hypot(r.width / 2, r.height / 2);
+            var proximity = Math.max(0, 1 - Math.abs(dist - edge) / 220);
+            card.style.setProperty('--cursor-angle', angle + 'deg');
+            card.style.setProperty('--glow-opacity', proximity.toFixed(3));
+          });
+        });
+      })();
+    </script>
+
+  </body>
+</html>
